@@ -1,0 +1,1 @@
+"""Alight FastAPI backend package."""

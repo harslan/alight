@@ -1,0 +1,32 @@
+# Environment & Secrets (never commit real API keys)
+.env
+*.env
+.env.*
+backend/.env
+!.env.example
+!backend/.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Video exports, launch media & temporary recording artifacts
+launch_clips/
+alight_launch_demo.mp4
+*.webm
+*.mp4
+playwright-report/
+test-results/
+capture_*.py
+
+# macOS / Editor
+.DS_Store
