@@ -2,8 +2,8 @@
 
 **Turn any flat 2D image (paintings, anime, or crumpled vintage photos) into a real-time relightable, breathing 2.5D scene in the browser using Google's `gemini-nano-banana-3` Promptable Visual Perception API.**
 
-
 https://github.com/user-attachments/assets/c87f6df9-9123-4728-bb2b-742cd890a755
+
 ---
 
 ## How It Works
@@ -43,40 +43,3 @@ cd backend
 pip install -r requirements.txt
 cp .env.example .env   # Add your GEMINI_API_KEY (or leave unset for Mock Mode)
 uvicorn main:app --reload --port 8000
-```
-
-### 2. Start the Vite + React Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open **[http://localhost:5173](http://localhost:5173)** and drop in an image.
-
----
-
-## Try the Examples
-
-Three ready-to-test hero images are included in [`examples/`](./examples/):
-
-- [`examples/Girl_with_a_Pearl_Earring.jpg`](./examples/Girl_with_a_Pearl_Earring.jpg) — Try **`Depicted`** + **Flashlight** (`Emissive Glow: 25%`) + **G-Buffer Wipe** to watch flat brushwork turn into sculpted 3D folds and a glinting pearl.
-- [`examples/Crumpled_Vintage_Photo.jpeg`](./examples/Crumpled_Vintage_Photo.jpeg) — **The signature test:** Run **`Physical`** mode first to relight every crumpled paper fold and crease, then switch to **`Depicted`** mode and click **Re-Generate Maps** to watch `gemini-nano-banana-3` ignore the paper completely and reconstruct the smooth 3D portrait inside.
-- [`examples/Anime_Character.jpeg`](./examples/Anime_Character.jpeg) — Try **`Depicted`** + **Neon Cyber** (`Emissive Glow: 100%`) to see orbiting cyan/magenta rim lights, swaying hair/cape, and glowing flames.
-
----
-
-## Project Structure
-
-```text
-alight/
-├── backend/          # FastAPI server, concurrent Gemini Interactions client, post-processing & Mock Mode
-├── frontend/         # React + Vite + TypeScript + Tailwind CSS + Three.js ray-marched GLSL studio
-├── examples/         # Ready-to-test hero images (painting, crumpled photo, anime)
-├── LICENSE           # MIT License
-└── README.md
-```
-
-## License
-
-MIT © 2026 Hasan Arslan — see [LICENSE](./LICENSE).
