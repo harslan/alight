@@ -2,7 +2,7 @@
 
 **Turn any flat 2D image (paintings, anime, or crumpled vintage photos) into a real-time relightable, breathing 2.5D scene in the browser using Google's `gemini-nano-banana-3` Promptable Visual Perception API.**
 
-<!-- Drag & drop alight_launch_demo.mp4 here on GitHub -->
+
 
 ---
 
