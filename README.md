@@ -30,7 +30,7 @@ All 4 aligned textures (Albedo + Normals + Depth + Life Mask) stream straight in
   - **Golden Hour** — Slow-drifting high-angle warm sunbeam casting long soft shadows
 - **60fps In-Shader G-Buffer Wipe Inspector:** Scrub across `Normals`, `Depth`, or `Life Mask` right on the canvas with a draggable glowing divider handle — rendered in WebGL so it's captured directly in video exports.
 - **Studio Controls Drawer:** Fine-tune **Light Depth (Z)**, **Shadow Softness**, **Motion Intensity**, **Ambient Dimness**, **Parallax Strength**, and **Emissive Glow (`0%`–`150%`)** in real time.
-- **1-Click 6s 60fps Viral Clip Exporter:** Uses `canvas.captureStream(60)` + `MediaRecorder` (`VP9` WebM) to record a choreographed 6-second figure-8 light sweep + parallax sway, optional mid-clip G-Buffer Wipe (`0 → 1 → 0`), and subtle watermark (`lit with alight.app`), auto-downloading `alight-scene.webm`.
+- **1-Click 6s 60fps Viral Clip Exporter:** Uses `canvas.captureStream(60)` + `MediaRecorder` (`VP9` WebM) to record a choreographed 6-second figure-8 light sweep + parallax sway, optional mid-clip G-Buffer Wipe (`0 → 1 → 0`), and subtle watermark (`github.com/harslan/alight`), auto-downloading `alight-scene.webm`.
 - **Built-In Mock Mode:** Runs out of the box with zero API key required — automatically synthesizes aligned normal, depth, and life maps so you can preview the full shader studio immediately.
 
 ---

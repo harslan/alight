@@ -289,7 +289,7 @@ function createWatermarkTexture(dpr: number): {
   pixelWidth: number;
   pixelHeight: number;
 } {
-  const cssWidth = 156;
+  const cssWidth = 200;
   const cssHeight = 24;
   const canvas = document.createElement('canvas');
   canvas.width = Math.round(cssWidth * dpr);
@@ -307,7 +307,7 @@ function createWatermarkTexture(dpr: number): {
     ctx.shadowBlur = 4;
     ctx.shadowOffsetY = 1;
     ctx.fillStyle = 'rgba(255, 255, 255, 0.5)';
-    ctx.fillText('lit with alight.app', cssWidth - 2, cssHeight / 2);
+    ctx.fillText('github.com/harslan/alight', cssWidth - 2, cssHeight / 2);
   }
 
   const texture = new THREE.CanvasTexture(canvas);
